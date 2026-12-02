@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0f172a"/>
+  <rect x="40" y="36" width="240" height="648" rx="16" fill="#0f766e"/>
+  <text x="64" y="100" fill="#fff" font-family="Georgia, serif" font-size="28">Nimbuslane</text>
+  <text x="64" y="150" fill="#fff" font-family="Georgia, serif" font-size="18">Dashboard</text>
+  <text x="64" y="200" fill="#fff" font-family="Georgia, serif" font-size="18">Customers</text>
+  <text x="64" y="250" fill="#fff" font-family="Georgia, serif" font-size="18">Invoices</text>
+  <text x="64" y="300" fill="#fff" font-family="Georgia, serif" font-size="18">Jobs</text>
+  <text x="320" y="110" fill="#f8fafc" font-family="Georgia, serif" font-size="36">Online Store Connector</text>
+  <rect x="320" y="160" width="280" height="120" rx="12" fill="#111827"/>
+  <text x="344" y="210" fill="#e2e8f0" font-family="Georgia, serif" font-size="20">Open jobs 28</text>
+  <rect x="620" y="160" width="280" height="120" rx="12" fill="#111827"/>
+  <text x="644" y="210" fill="#e2e8f0" font-family="Georgia, serif" font-size="20">Penang</text>
+  <rect x="920" y="160" width="280" height="120" rx="12" fill="#111827"/>
+  <text x="944" y="210" fill="#e2e8f0" font-family="Georgia, serif" font-size="20">3 roles</text>
+</svg>

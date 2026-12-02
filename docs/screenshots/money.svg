@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0f766e"/>
+  <text x="70" y="120" fill="#fff" font-family="Georgia, serif" font-size="42">Nimbuslane</text>
+  <text x="70" y="180" fill="#fff" font-family="Georgia, serif" font-size="24">Retail · invoices and payments</text>
+  <rect x="70" y="240" width="520" height="80" rx="12" fill="#fff"/>
+  <text x="94" y="290" fill="#0f172a" font-family="Georgia, serif" font-size="22">INV-26001 · sent</text>
+  <rect x="70" y="340" width="520" height="80" rx="12" fill="#fff"/>
+  <text x="94" y="390" fill="#0f172a" font-family="Georgia, serif" font-size="22">INV-26004 · paid</text>
+</svg>

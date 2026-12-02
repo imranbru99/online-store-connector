@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#f8fafc"/>
+  <rect x="60" y="40" width="1160" height="640" rx="18" fill="#fff"/>
+  <rect x="60" y="40" width="1160" height="80" fill="#0f766e"/>
+  <text x="90" y="92" fill="#fff" font-family="Georgia, serif" font-size="30">Nimbuslane · customer</text>
+  <text x="90" y="190" fill="#334155" font-family="Georgia, serif" font-size="20">Name</text>
+  <rect x="90" y="204" width="640" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="90" y="300" fill="#334155" font-family="Georgia, serif" font-size="20">City · Penang</text>
+  <rect x="90" y="314" width="640" height="48" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+</svg>
